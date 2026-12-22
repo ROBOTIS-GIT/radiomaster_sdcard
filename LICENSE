@@ -1,0 +1,14 @@
+AI Sapiens K1 RadioMaster SD Card Package
+
+Copyright 2026 ROBOTIS CO., LTD.
+
+This package contains files under different licenses:
+
+- Package data, Lua scripts, model setup, motion table, tests and documents
+  by ROBOTIS: Apache-2.0, see LICENSES/Apache-2.0.txt.
+- Firmware image in sdcard/FIRMWARE: GPL-2.0-only, see
+  LICENSES/GPL-2.0-only.txt. The source code is named in NOTICE.md.
+- Components in the firmware image: see THIRD_PARTY_LICENSES.md.
+- Voice prompts in sdcard/SOUNDS: see THIRD_PARTY_LICENSES.md.
+
+The license texts are in LICENSES/.

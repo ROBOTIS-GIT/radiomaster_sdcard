@@ -1,0 +1,18 @@
+# Local OS and mount artifacts
+.DS_Store
+Thumbs.db
+
+# Files that can appear if the SD card is copied again later
+BACKUP/
+sdcard/.Trash-*/
+sdcard/System Volume Information/
+sdcard/LOGS/
+sdcard/SCREENSHOTS/
+sdcard/BACKUP/
+sdcard/RADIO/k1-estop.txt
+sdcard/**/*.luac
+sdcard/**/*.before_*
+sdcard/**/*.disabled_*
+sdcard/FIRMWARE/*.before_*
+sdcard/FIRMWARE/K1-???-2.10.0-POCKET.bin
+sdcard/FIRMWARE/SNPR50A????-*-POCKET.bin

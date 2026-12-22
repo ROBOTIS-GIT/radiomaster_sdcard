@@ -1,0 +1,14 @@
+*.bin binary
+*.bmp binary
+*.luac binary
+*.png binary
+*.wav binary
+*.uf2 binary
+
+# Keep packaged Lua and mode tables identical across checkouts.
+sdcard/**/*.lua text eol=lf
+sdcard/**/*.txt text eol=lf
+
+# Preserve EdgeTX settings byte-for-byte, including embedded checksums.
+sdcard/**/*.yml -text
+

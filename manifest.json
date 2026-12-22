@@ -1,0 +1,198 @@
+{
+  "schemaVersion": 1,
+  "packageName": "ROBOTIS K1 RadioMaster Pocket: custom branch of EdgeTX v2.12.6",
+  "packageVersion": "2026-12-22",
+  "target": "radiomaster-pocket",
+  "sdCardVersion": "2.12",
+  "firmware": {
+    "id": "k1-firmware",
+    "repo": "https://github.com/ROBOTIS-GIT/edgetx.git",
+    "upstream": "https://github.com/EdgeTX/edgetx.git",
+    "commit": "3a446bf1f9d0c77c979d97671679dfc928e3a0cc",
+    "binPath": "sdcard/FIRMWARE/K1-2.12.6-POCKET.bin",
+    "git": "3a446bf1",
+    "bootName": "SNPR50A0000",
+    "version": "2.12.6-selfbuild",
+    "sha256": "feb9709aa4f8b24d486ce166d25ff39944593d83f2145210820ce9019416aea6",
+    "license": "GPL-2.0-only",
+    "workingTreeBuild": false
+  },
+  "files": [
+    {
+      "id": "k1-firmware",
+      "label": "K1 firmware bin",
+      "source": "sdcard/FIRMWARE/K1-2.12.6-POCKET.bin",
+      "target": "FIRMWARE/K1-2.12.6-POCKET.bin",
+      "category": "firmware",
+      "required": true,
+      "defaultSelected": true,
+      "sha256": "feb9709aa4f8b24d486ce166d25ff39944593d83f2145210820ce9019416aea6",
+      "license": "GPL-2.0-only"
+    },
+    {
+      "id": "model00",
+      "label": "Radio model setup",
+      "source": "sdcard/MODELS/model00.yml",
+      "target": "MODELS/model00.yml",
+      "category": "model",
+      "required": true,
+      "defaultSelected": true,
+      "sha256": "40b98039b88a36bbba9e0623e8814d9999965409c6da91679850f469d049f342",
+      "license": "Apache-2.0"
+    },
+    {
+      "id": "robot-telemetry-lua",
+      "label": "Robot telemetry Lua",
+      "source": "sdcard/SCRIPTS/TELEMETRY/ROBOT.lua",
+      "target": "SCRIPTS/TELEMETRY/ROBOT.lua",
+      "category": "script",
+      "required": true,
+      "defaultSelected": true,
+      "sha256": "85c475686bc6ec36e0f2e64629887ea08e8ce6ce2517e0b7c2b8898edd4dafe7",
+      "license": "Apache-2.0"
+    },
+    {
+      "id": "battery-diagnostics-lua",
+      "label": "Battery diagnostics Lua",
+      "source": "sdcard/SCRIPTS/TELEMETRY/K1BATT.lua",
+      "target": "SCRIPTS/TELEMETRY/K1BATT.lua",
+      "category": "script",
+      "required": true,
+      "defaultSelected": true,
+      "sha256": "a31e699ad1f5289afff4f44fd72d4022578e30f820a5f67ca1bafc48a2eb52b4",
+      "license": "Apache-2.0"
+    },
+    {
+      "id": "link-diagnostics-lua",
+      "label": "Link diagnostics Lua",
+      "source": "sdcard/SCRIPTS/TELEMETRY/K1LINK.lua",
+      "target": "SCRIPTS/TELEMETRY/K1LINK.lua",
+      "category": "script",
+      "required": true,
+      "defaultSelected": true,
+      "sha256": "daec8a7b983074cda86a339a2a63cf337f778639404b1777d08d78d8f321254f",
+      "license": "Apache-2.0"
+    },
+    {
+      "id": "rf-diagnostics-lua",
+      "label": "RF diagnostics Lua",
+      "source": "sdcard/SCRIPTS/TELEMETRY/K1RF.lua",
+      "target": "SCRIPTS/TELEMETRY/K1RF.lua",
+      "category": "script",
+      "required": true,
+      "defaultSelected": true,
+      "sha256": "447676345184f8ef348e6de4921a08963c3e8ac16b031d0a8f6eb574bc5dfd51",
+      "license": "Apache-2.0"
+    },
+    {
+      "id": "mode-tool-lua",
+      "label": "Mode tool Lua",
+      "source": "sdcard/SCRIPTS/TOOLS/MODE.lua",
+      "target": "SCRIPTS/TOOLS/MODE.lua",
+      "category": "script",
+      "required": true,
+      "defaultSelected": true,
+      "sha256": "d4a1742390087acb6c01b3df5f4483a0b92eb894ea077d7e31a2bd790bd5c49d",
+      "license": "Apache-2.0"
+    },
+    {
+      "id": "main-mode-table",
+      "label": "Main screen mode table",
+      "source": "sdcard/RADIO/k1-modes.txt",
+      "target": "RADIO/k1-modes.txt",
+      "category": "radio",
+      "required": true,
+      "defaultSelected": true,
+      "sha256": "fda2e025868f3cb30a19496092f1345314d57ba09059df4e91954f54ff275ef2",
+      "license": "Apache-2.0"
+    },
+    {
+      "id": "estop-active-voice",
+      "label": "E-stop active voice",
+      "source": "sdcard/SOUNDS/en/k1activ_woman.wav",
+      "target": "SOUNDS/en/k1activ_woman.wav",
+      "category": "sound",
+      "required": true,
+      "defaultSelected": false,
+      "sha256": "5681cf60a2b5c9be52cf11813279b8f771acbca681d4ff8794f4ef39700c823a",
+      "license": "NOASSERTION"
+    },
+    {
+      "id": "estop-clear-voice",
+      "label": "E-stop clear voice",
+      "source": "sdcard/SOUNDS/en/k1deact_woman.wav",
+      "target": "SOUNDS/en/k1deact_woman.wav",
+      "category": "sound",
+      "required": true,
+      "defaultSelected": false,
+      "sha256": "ae5cd2457828af23016e7af39681184528a473c9d398e475319c792f35c61ff2",
+      "license": "NOASSERTION"
+    },
+    {
+      "id": "robot-battery-low-voice",
+      "label": "Robot battery low voice",
+      "source": "sdcard/SOUNDS/en/SYSTEM/robot_battery_low.wav",
+      "target": "SOUNDS/en/SYSTEM/robot_battery_low.wav",
+      "category": "sound",
+      "required": true,
+      "defaultSelected": true,
+      "sha256": "18ae62f2e60d350527779b55ce696cc0524b68daa6cd08fc8a4666ee163fa981",
+      "license": "NOASSERTION"
+    },
+    {
+      "id": "robot-battery-10-voice",
+      "label": "Robot battery 10 voice",
+      "source": "sdcard/SOUNDS/en/SYSTEM/robot_battery_10.wav",
+      "target": "SOUNDS/en/SYSTEM/robot_battery_10.wav",
+      "category": "sound",
+      "required": true,
+      "defaultSelected": true,
+      "sha256": "3427900159322eab0dc6bba1df357f24903e6f4691a25f5bf092554ec17a4076",
+      "license": "NOASSERTION"
+    },
+    {
+      "id": "robot-battery-20-voice",
+      "label": "Robot battery 20 voice",
+      "source": "sdcard/SOUNDS/en/SYSTEM/robot_battery_20.wav",
+      "target": "SOUNDS/en/SYSTEM/robot_battery_20.wav",
+      "category": "sound",
+      "required": true,
+      "defaultSelected": true,
+      "sha256": "bbd39cc614e11f880148dfdd407310faec6c7e4b02d7f4a2b06302406fe3a0db",
+      "license": "NOASSERTION"
+    },
+    {
+      "id": "robot-battery-30-voice",
+      "label": "Robot battery 30 voice",
+      "source": "sdcard/SOUNDS/en/SYSTEM/robot_battery_30.wav",
+      "target": "SOUNDS/en/SYSTEM/robot_battery_30.wav",
+      "category": "sound",
+      "required": true,
+      "defaultSelected": true,
+      "sha256": "eeacc9bdb356fb378dfdcf1ba917e8fa0c1c1a55e43f7b435c5b03efe1dfbb43",
+      "license": "NOASSERTION"
+    },
+    {
+      "id": "robot-battery-40-voice",
+      "label": "Robot battery 40 voice",
+      "source": "sdcard/SOUNDS/en/SYSTEM/robot_battery_40.wav",
+      "target": "SOUNDS/en/SYSTEM/robot_battery_40.wav",
+      "category": "sound",
+      "required": true,
+      "defaultSelected": true,
+      "sha256": "0a6c26d2da542bb555f382df8a5469f947f4eeab88992bcd35672bec05d3a097",
+      "license": "NOASSERTION"
+    },
+    {
+      "id": "robot-battery-50-voice",
+      "label": "Robot battery 50 voice",
+      "source": "sdcard/SOUNDS/en/SYSTEM/robot_battery_50.wav",
+      "target": "SOUNDS/en/SYSTEM/robot_battery_50.wav",
+      "category": "sound",
+      "required": true,
+      "defaultSelected": true,
+      "sha256": "e494bad7b1f295093b87b80f28b4426828a3a8a27387be00fdb5da1344088433",
+      "license": "NOASSERTION"
+    }
+  ]
+}
