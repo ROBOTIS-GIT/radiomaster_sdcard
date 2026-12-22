@@ -29,5 +29,5 @@ parts that are not in this image.
   training used permissive or non-copyrighted audio, including synthetic audio
   from closed commercial TTS models. The model and the synthesis software are
   not part of this package.
-- `manifest.json` lists the prompts as `NOASSERTION`: no license is stated for
-  these files yet.
+- ROBOTIS licenses these voice prompts under [Apache-2.0](LICENSES/Apache-2.0.txt)
+  to the extent that it holds rights in them.

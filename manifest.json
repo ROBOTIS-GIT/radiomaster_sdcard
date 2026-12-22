@@ -115,7 +115,7 @@
       "required": true,
       "defaultSelected": false,
       "sha256": "5681cf60a2b5c9be52cf11813279b8f771acbca681d4ff8794f4ef39700c823a",
-      "license": "NOASSERTION"
+      "license": "Apache-2.0"
     },
     {
       "id": "estop-clear-voice",
@@ -126,7 +126,7 @@
       "required": true,
       "defaultSelected": false,
       "sha256": "ae5cd2457828af23016e7af39681184528a473c9d398e475319c792f35c61ff2",
-      "license": "NOASSERTION"
+      "license": "Apache-2.0"
     },
     {
       "id": "robot-battery-low-voice",
@@ -137,7 +137,7 @@
       "required": true,
       "defaultSelected": true,
       "sha256": "18ae62f2e60d350527779b55ce696cc0524b68daa6cd08fc8a4666ee163fa981",
-      "license": "NOASSERTION"
+      "license": "Apache-2.0"
     },
     {
       "id": "robot-battery-10-voice",
@@ -148,7 +148,7 @@
       "required": true,
       "defaultSelected": true,
       "sha256": "3427900159322eab0dc6bba1df357f24903e6f4691a25f5bf092554ec17a4076",
-      "license": "NOASSERTION"
+      "license": "Apache-2.0"
     },
     {
       "id": "robot-battery-20-voice",
@@ -159,7 +159,7 @@
       "required": true,
       "defaultSelected": true,
       "sha256": "bbd39cc614e11f880148dfdd407310faec6c7e4b02d7f4a2b06302406fe3a0db",
-      "license": "NOASSERTION"
+      "license": "Apache-2.0"
     },
     {
       "id": "robot-battery-30-voice",
@@ -170,7 +170,7 @@
       "required": true,
       "defaultSelected": true,
       "sha256": "eeacc9bdb356fb378dfdcf1ba917e8fa0c1c1a55e43f7b435c5b03efe1dfbb43",
-      "license": "NOASSERTION"
+      "license": "Apache-2.0"
     },
     {
       "id": "robot-battery-40-voice",
@@ -181,7 +181,7 @@
       "required": true,
       "defaultSelected": true,
       "sha256": "0a6c26d2da542bb555f382df8a5469f947f4eeab88992bcd35672bec05d3a097",
-      "license": "NOASSERTION"
+      "license": "Apache-2.0"
     },
     {
       "id": "robot-battery-50-voice",
@@ -192,7 +192,7 @@
       "required": true,
       "defaultSelected": true,
       "sha256": "e494bad7b1f295093b87b80f28b4426828a3a8a27387be00fdb5da1344088433",
-      "license": "NOASSERTION"
+      "license": "Apache-2.0"
     }
   ]
 }

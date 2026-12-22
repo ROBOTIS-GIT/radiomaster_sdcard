@@ -24,8 +24,8 @@ def verify_notices(fw, files):
             "Inconsistent EdgeTX license")
     for item in files.values():
         if item["category"] == "sound":
-            require(item["license"] == "NOASSERTION",
-                    f"Review voice rights before assigning a license: {item['target']}")
+            require(item["license"] == "Apache-2.0",
+                    f"Unexpected voice prompt license: {item['target']}")
     for name in ("LICENSE", "NOTICE.md", "THIRD_PARTY_LICENSES.md",
                  "LICENSES/Apache-2.0.txt", "LICENSES/GPL-2.0-only.txt",
                  "LICENSES/Pocket-notices.txt",
