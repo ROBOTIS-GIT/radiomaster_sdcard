@@ -80,4 +80,10 @@ texlua tests/estop.lua
 
 ## License
 
-This package contains files under different licenses. The Lua scripts, model setup and package data by ROBOTIS are licensed under [Apache-2.0](LICENSES/Apache-2.0.txt). The firmware image is licensed under [GPL-2.0-only](LICENSES/GPL-2.0-only.txt). See [LICENSE](LICENSE), [NOTICE.md](NOTICE.md) and [THIRD_PARTY_LICENSES.md](THIRD_PARTY_LICENSES.md).
+Copyright 2026 ROBOTIS CO., LTD.
+
+The files by ROBOTIS in this package are licensed under [Apache-2.0](LICENSE) unless marked otherwise.
+
+**The firmware image in `sdcard/FIRMWARE` is not covered by Apache-2.0.** It is built from EdgeTX and licensed under [GPL-2.0-only](LICENSES/GPL-2.0-only.txt). [NOTICE.md](NOTICE.md) names its source code.
+
+[THIRD_PARTY_LICENSES.md](THIRD_PARTY_LICENSES.md) lists the components in the firmware image and the origin of the voice prompts.

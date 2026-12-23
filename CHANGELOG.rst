@@ -9,6 +9,8 @@ Changelog for radiomaster_sdcard
 * The firmware no longer saves the stop request on the SD card. An existing
   ``RADIO/k1-estop.txt`` is not used.
 * Updated the firmware source to ROBOTIS-GIT/edgetx 66e8c14f.
+* Replaced the license summary in LICENSE with the Apache-2.0 text. The
+  firmware image remains licensed under GPL-2.0-only.
 * Contributors: Eunsung Kim
 
 1.0.0 (2026-12-22)
