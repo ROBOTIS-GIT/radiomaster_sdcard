@@ -8,12 +8,12 @@
     "id": "k1-firmware",
     "repo": "https://github.com/ROBOTIS-GIT/edgetx.git",
     "upstream": "https://github.com/EdgeTX/edgetx.git",
-    "commit": "3a446bf1f9d0c77c979d97671679dfc928e3a0cc",
+    "commit": "66e8c14f006337d71e82e2f5de56495d9d51ad8b",
     "binPath": "sdcard/FIRMWARE/K1-2.12.6-POCKET.bin",
-    "git": "3a446bf1",
+    "git": "66e8c14f",
     "bootName": "SNPR50A0000",
     "version": "2.12.6-selfbuild",
-    "sha256": "feb9709aa4f8b24d486ce166d25ff39944593d83f2145210820ce9019416aea6",
+    "sha256": "ec268269f166d3a7ddf158ea2b51796d1e79fc7c7614ac29becc8f4641dd3460",
     "license": "GPL-2.0-only",
     "workingTreeBuild": false
   },
@@ -26,7 +26,7 @@
       "category": "firmware",
       "required": true,
       "defaultSelected": true,
-      "sha256": "feb9709aa4f8b24d486ce166d25ff39944593d83f2145210820ce9019416aea6",
+      "sha256": "ec268269f166d3a7ddf158ea2b51796d1e79fc7c7614ac29becc8f4641dd3460",
       "license": "GPL-2.0-only"
     },
     {

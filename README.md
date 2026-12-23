@@ -10,7 +10,7 @@ For product information and documentation, visit:
   - [Documentation for AI Sapiens](https://docs.robotis.com/docs/systems/aisapiens/introduction)
 
 To get the source code of the firmware, visit:
-  - [AI Sapiens K1 RadioMaster Pocket Firmware](https://github.com/ROBOTIS-GIT/edgetx/tree/3a446bf1f9d0c77c979d97671679dfc928e3a0cc)
+  - [AI Sapiens K1 RadioMaster Pocket Firmware](https://github.com/ROBOTIS-GIT/edgetx/tree/66e8c14f006337d71e82e2f5de56495d9d51ad8b)
 
 To explore the ROS 2 packages for the AI Sapiens, visit:
   - [AI Sapiens ROS 2 Packages](https://github.com/ROBOTIS-GIT/ai_sapiens)
@@ -45,9 +45,9 @@ This is an addition to the standard [EdgeTX 2.12 SD card files](https://github.c
 3. Delete the old `.luac` file next to each `.lua` file you replaced.
 4. Eject the SD card safely. Turn the transmitter off, then hold both horizontal trims inward while you turn it on.
 5. Select **Write Firmware** and choose `K1-2.12.6-POCKET.bin`. This updates the firmware and keeps the installed bootloader.
-6. Restart the transmitter and check that **SYS > VERSION** shows `ROBOTIS K1 custom branch` and `3a446bf1`.
+6. Restart the transmitter and check that **SYS > VERSION** shows `ROBOTIS K1 custom branch` and `66e8c14f`.
 
-The image uses the generic serial number `SNPR50A0000`. To use your own serial number, [build the firmware](https://github.com/ROBOTIS-GIT/edgetx/blob/3a446bf1f9d0c77c979d97671679dfc928e3a0cc/docker/README.md) with it.
+The image uses the generic serial number `SNPR50A0000`. To use your own serial number, [build the firmware](https://github.com/ROBOTIS-GIT/edgetx/blob/66e8c14f006337d71e82e2f5de56495d9d51ad8b/docker/README.md) with it.
 
 ## Channels
 
@@ -65,7 +65,7 @@ To rename motions, edit the first column of `RADIO/k1-modes.txt` and keep the or
 
 - The stop request is not an independent safety device. Always keep the physical e-stop of the robot within reach.
 - Push both horizontal trims outward for 0.5 s to request a stop. Release them, then hold for 3 s to clear it.
-- The transmitter saves the last request in `RADIO/k1-estop.txt` and sends a saved stop again after a power cycle. Do not copy this file to another transmitter.
+- Turning on the transmitter releases its own stop request, even if you set it before you turned the transmitter off. The physical e-stop of the robot stays active.
 - If the robot controller restarts, it forgets the transmitter stop until the link returns.
 - The screen shows what the transmitter requests. It does not confirm that the robot has stopped.
 

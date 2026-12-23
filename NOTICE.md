@@ -13,9 +13,9 @@
 ## Source code of the firmware image
 
 - File: `sdcard/FIRMWARE/K1-2.12.6-POCKET.bin`
-- Source: [ROBOTIS-GIT/edgetx at `3a446bf1`](https://github.com/ROBOTIS-GIT/edgetx/tree/3a446bf1f9d0c77c979d97671679dfc928e3a0cc)
+- Source: [ROBOTIS-GIT/edgetx at `66e8c14f`](https://github.com/ROBOTIS-GIT/edgetx/tree/66e8c14f006337d71e82e2f5de56495d9d51ad8b)
   with the submodules pinned by that commit
-- Build instructions: [docker/README.md](https://github.com/ROBOTIS-GIT/edgetx/blob/3a446bf1f9d0c77c979d97671679dfc928e3a0cc/docker/README.md)
+- Build instructions: [docker/README.md](https://github.com/ROBOTIS-GIT/edgetx/blob/66e8c14f006337d71e82e2f5de56495d9d51ad8b/docker/README.md)
 - Builder: `ghcr.io/edgetx/edgetx-dev:2.12.0` (linux/amd64), digest
   `sha256:c7625251a8808a955720ae9dd86bf1c220b3349204608edfcb005a12808b77c3`
 - Target: X7 / POCKET, English, serial number `SNPR50A0000`
