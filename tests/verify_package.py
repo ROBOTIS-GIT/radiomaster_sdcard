@@ -26,7 +26,7 @@ def verify_notices(fw, files):
         if item["category"] == "sound":
             require(item["license"] == "Apache-2.0",
                     f"Unexpected voice prompt license: {item['target']}")
-    for name in ("LICENSE", "NOTICE.md", "THIRD_PARTY_LICENSES.md",
+    for name in ("LICENSE", "NOTICE.md", "THIRD_PARTY.md",
                  "LICENSES/Apache-2.0.txt", "LICENSES/GPL-2.0-only.txt",
                  "LICENSES/Pocket-notices.txt",
                  "LICENSES/GCC-runtime.txt", "LICENSES/Newlib.txt"):

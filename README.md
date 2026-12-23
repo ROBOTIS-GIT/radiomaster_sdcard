@@ -10,7 +10,7 @@ For product information and documentation, visit:
   - [Documentation for AI Sapiens](https://docs.robotis.com/docs/systems/aisapiens/introduction)
 
 To get the source code of the firmware, visit:
-  - [AI Sapiens K1 RadioMaster Pocket Firmware](https://github.com/ROBOTIS-GIT/edgetx/tree/3a446bf1f9d0c77c979d97671679dfc928e3a0cc)
+  - [AI Sapiens K1 RadioMaster Pocket Firmware](https://github.com/ROBOTIS-GIT/edgetx/tree/feature-k1-edgetx)
 
 To explore the ROS 2 packages for the AI Sapiens, visit:
   - [AI Sapiens ROS 2 Packages](https://github.com/ROBOTIS-GIT/ai_sapiens)
@@ -25,6 +25,7 @@ To learn more about EdgeTX, visit:
 
 ```text
 ├── manifest.json                Version, source commit and checksum of every file
+├── CHANGELOG.rst                Changes in each version
 ├── docs/k1-telemetry-values.md  Meaning of the telemetry values
 ├── sdcard/                      Files to copy to the SD card
 │   ├── FIRMWARE/                Firmware image, including the bootloader
@@ -45,9 +46,9 @@ This is an addition to the standard [EdgeTX 2.12 SD card files](https://github.c
 3. Delete the old `.luac` file next to each `.lua` file you replaced.
 4. Eject the SD card safely. Turn the transmitter off, then hold both horizontal trims inward while you turn it on.
 5. Select **Write Firmware** and choose `K1-2.12.6-POCKET.bin`. This updates the firmware and keeps the installed bootloader.
-6. Restart the transmitter and check that **SYS > VERSION** shows `ROBOTIS K1 custom branch` and `3a446bf1`.
+6. Restart the transmitter and check that **SYS > VERSION** shows `ROBOTIS K1 custom branch` and `66e8c14f`.
 
-The image uses the generic serial number `SNPR50A0000`. To use your own serial number, [build the firmware](https://github.com/ROBOTIS-GIT/edgetx/blob/3a446bf1f9d0c77c979d97671679dfc928e3a0cc/docker/README.md) with it.
+The image uses the generic serial number `SNPR50A0000`. To use your own serial number, [build the firmware](https://github.com/ROBOTIS-GIT/edgetx/blob/66e8c14f006337d71e82e2f5de56495d9d51ad8b/docker/README.md) with it.
 
 ## Channels
 
@@ -57,7 +58,7 @@ The image uses the generic serial number `SNPR50A0000`. To use your own serial n
 | CH5 - CH9 | SA, SB, SC, SD, SE | Switch positions |
 | CH10 | P1 | Dial position |
 | CH11 | Roller | Motion slot: `1000 + 5 * slot` us, slots 0 to 199 |
-| CH12 | Both horizontal trims | Stop request: 2000 us stop, 1000 us released, 1500 us until the first gesture |
+| CH12 | Both horizontal trims | Stop request: 2000 us stop, 1000 us released (sent at startup) |
 
 To rename motions, edit the first column of `RADIO/k1-modes.txt` and keep the order and the numbers. Changing a name does not add a motion to the robot.
 
@@ -65,8 +66,9 @@ To rename motions, edit the first column of `RADIO/k1-modes.txt` and keep the or
 
 - The stop request is not an independent safety device. Always keep the physical e-stop of the robot within reach.
 - Push both horizontal trims outward for 0.5 s to request a stop. Release them, then hold for 3 s to clear it.
-- The transmitter saves the last request in `RADIO/k1-estop.txt` and sends a saved stop again after a power cycle. Do not copy this file to another transmitter.
-- If the robot controller restarts, it forgets the transmitter stop until the link returns.
+- Turning on the transmitter releases its own stop request, even if you set it before you turned the transmitter off. The physical e-stop of the robot stays active.
+- Before you go back to version 1.0.0, delete `RADIO/k1-estop.txt` from the SD card. Version 1.1.0 ignores this file but does not delete it, so 1.0.0 can send an old stop request again.
+- If the robot loses power, it can forget the transmitter stop until the link returns.
 - The screen shows what the transmitter requests. It does not confirm that the robot has stopped.
 
 ## Package checks
@@ -79,4 +81,10 @@ texlua tests/estop.lua
 
 ## License
 
-This package contains files under different licenses. The Lua scripts, model setup and package data by ROBOTIS are licensed under [Apache-2.0](LICENSES/Apache-2.0.txt). The firmware image is licensed under [GPL-2.0-only](LICENSES/GPL-2.0-only.txt). See [LICENSE](LICENSE), [NOTICE.md](NOTICE.md) and [THIRD_PARTY_LICENSES.md](THIRD_PARTY_LICENSES.md).
+Copyright 2026 ROBOTIS CO., LTD.
+
+The files by ROBOTIS in this package are licensed under [Apache-2.0](LICENSE) unless marked otherwise.
+
+**The firmware image in `sdcard/FIRMWARE` is not covered by Apache-2.0.** It is built from EdgeTX and licensed under [GPL-2.0-only](LICENSES/GPL-2.0-only.txt). [NOTICE.md](NOTICE.md) names its source code.
+
+[THIRD_PARTY.md](THIRD_PARTY.md) lists the components in the firmware image and the origin of the voice prompts.
