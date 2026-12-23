@@ -67,6 +67,7 @@ To rename motions, edit the first column of `RADIO/k1-modes.txt` and keep the or
 - The stop request is not an independent safety device. Always keep the physical e-stop of the robot within reach.
 - Push both horizontal trims outward for 0.5 s to request a stop. Release them, then hold for 3 s to clear it.
 - Turning on the transmitter releases its own stop request, even if you set it before you turned the transmitter off. The physical e-stop of the robot stays active.
+- Before you go back to version 1.0.0, delete `RADIO/k1-estop.txt` from the SD card. Version 1.1.0 ignores this file but does not delete it, so 1.0.0 can send an old stop request again.
 - If the robot loses power, it can forget the transmitter stop until the link returns.
 - The screen shows what the transmitter requests. It does not confirm that the robot has stopped.
 
