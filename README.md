@@ -25,6 +25,7 @@ To learn more about EdgeTX, visit:
 
 ```text
 ├── manifest.json                Version, source commit and checksum of every file
+├── CHANGELOG.rst                Changes in each version
 ├── docs/k1-telemetry-values.md  Meaning of the telemetry values
 ├── sdcard/                      Files to copy to the SD card
 │   ├── FIRMWARE/                Firmware image, including the bootloader
@@ -57,7 +58,7 @@ The image uses the generic serial number `SNPR50A0000`. To use your own serial n
 | CH5 - CH9 | SA, SB, SC, SD, SE | Switch positions |
 | CH10 | P1 | Dial position |
 | CH11 | Roller | Motion slot: `1000 + 5 * slot` us, slots 0 to 199 |
-| CH12 | Both horizontal trims | Stop request: 2000 us stop, 1000 us released, 1500 us until the first gesture |
+| CH12 | Both horizontal trims | Stop request: 2000 us stop, 1000 us released (sent at startup) |
 
 To rename motions, edit the first column of `RADIO/k1-modes.txt` and keep the order and the numbers. Changing a name does not add a motion to the robot.
 

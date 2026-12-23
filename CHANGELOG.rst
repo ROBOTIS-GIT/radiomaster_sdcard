@@ -1,0 +1,17 @@
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Changelog for radiomaster_sdcard
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+1.1.0 (2026-12-23)
+------------------
+* Changed the firmware to release the transmitter stop request at startup.
+  The physical e-stop of the robot is not affected.
+* The firmware no longer saves the stop request on the SD card.
+* Updated the firmware source to ROBOTIS-GIT/edgetx 66e8c14f.
+* Contributors: Eunsung Kim
+
+1.0.0 (2026-12-22)
+------------------
+* Added the AI Sapiens K1 SD card package for the RadioMaster Pocket,
+  based on EdgeTX v2.12.6.
+* Contributors: Eunsung Kim

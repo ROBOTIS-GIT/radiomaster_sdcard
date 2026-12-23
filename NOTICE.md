@@ -19,7 +19,7 @@
 - Builder: `ghcr.io/edgetx/edgetx-dev:2.12.0` (linux/amd64), digest
   `sha256:c7625251a8808a955720ae9dd86bf1c220b3349204608edfcb005a12808b77c3`
 - Target: X7 / POCKET, English, serial number `SNPR50A0000`
-- For an identical file, export `TZ=UTC` and `SOURCE_DATE_EPOCH=1797927834`
+- For an identical file, export `TZ=UTC` and `SOURCE_DATE_EPOCH=1797991586`
   inside the builder before you run the CMake commands of the build
   instructions.
 
