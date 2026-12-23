@@ -10,7 +10,7 @@ For product information and documentation, visit:
   - [Documentation for AI Sapiens](https://docs.robotis.com/docs/systems/aisapiens/introduction)
 
 To get the source code of the firmware, visit:
-  - [AI Sapiens K1 RadioMaster Pocket Firmware](https://github.com/ROBOTIS-GIT/edgetx/tree/66e8c14f006337d71e82e2f5de56495d9d51ad8b)
+  - [AI Sapiens K1 RadioMaster Pocket Firmware](https://github.com/ROBOTIS-GIT/edgetx/tree/feature-k1-edgetx)
 
 To explore the ROS 2 packages for the AI Sapiens, visit:
   - [AI Sapiens ROS 2 Packages](https://github.com/ROBOTIS-GIT/ai_sapiens)
@@ -67,7 +67,7 @@ To rename motions, edit the first column of `RADIO/k1-modes.txt` and keep the or
 - The stop request is not an independent safety device. Always keep the physical e-stop of the robot within reach.
 - Push both horizontal trims outward for 0.5 s to request a stop. Release them, then hold for 3 s to clear it.
 - Turning on the transmitter releases its own stop request, even if you set it before you turned the transmitter off. The physical e-stop of the robot stays active.
-- If the robot controller restarts, it forgets the transmitter stop until the link returns.
+- If the robot loses power, it can forget the transmitter stop until the link returns.
 - The screen shows what the transmitter requests. It does not confirm that the robot has stopped.
 
 ## Package checks

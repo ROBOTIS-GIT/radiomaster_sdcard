@@ -6,7 +6,8 @@ Changelog for radiomaster_sdcard
 ------------------
 * Changed the firmware to release the transmitter stop request at startup.
   The physical e-stop of the robot is not affected.
-* The firmware no longer saves the stop request on the SD card.
+* The firmware no longer saves the stop request on the SD card. An existing
+  ``RADIO/k1-estop.txt`` is not used.
 * Updated the firmware source to ROBOTIS-GIT/edgetx 66e8c14f.
 * Contributors: Eunsung Kim
 
