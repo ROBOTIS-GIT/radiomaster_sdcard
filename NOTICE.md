@@ -7,7 +7,7 @@
   licensed under [GPL-2.0-only](LICENSES/GPL-2.0-only.txt). EdgeTX and its
   contributors keep their copyrights. ROBOTIS maintains the K1 changes. This
   is not an official EdgeTX release.
-- [THIRD_PARTY_LICENSES.md](THIRD_PARTY_LICENSES.md) lists the components in
+- [THIRD_PARTY.md](THIRD_PARTY.md) lists the components in
   the firmware image and the origin of the voice prompts.
 
 ## Source code of the firmware image

@@ -86,4 +86,4 @@ The files by ROBOTIS in this package are licensed under [Apache-2.0](LICENSE) un
 
 **The firmware image in `sdcard/FIRMWARE` is not covered by Apache-2.0.** It is built from EdgeTX and licensed under [GPL-2.0-only](LICENSES/GPL-2.0-only.txt). [NOTICE.md](NOTICE.md) names its source code.
 
-[THIRD_PARTY_LICENSES.md](THIRD_PARTY_LICENSES.md) lists the components in the firmware image and the origin of the voice prompts.
+[THIRD_PARTY.md](THIRD_PARTY.md) lists the components in the firmware image and the origin of the voice prompts.
