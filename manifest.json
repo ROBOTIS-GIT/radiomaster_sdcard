@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "packageName": "ROBOTIS K1 RadioMaster Pocket: custom branch of EdgeTX v2.12.6",
-  "packageVersion": "1.1.0",
+  "packageVersion": "1.1.1",
   "target": "radiomaster-pocket",
   "sdCardVersion": "2.12",
   "firmware": {
@@ -48,7 +48,7 @@
       "category": "script",
       "required": true,
       "defaultSelected": true,
-      "sha256": "85c475686bc6ec36e0f2e64629887ea08e8ce6ce2517e0b7c2b8898edd4dafe7",
+      "sha256": "1c863bd0bdea5f41d3219b4dcbad0d05ee707e8ffefec21b3b92b361c0d7f5ef",
       "license": "Apache-2.0"
     },
     {
@@ -92,7 +92,7 @@
       "category": "script",
       "required": true,
       "defaultSelected": true,
-      "sha256": "d4a1742390087acb6c01b3df5f4483a0b92eb894ea077d7e31a2bd790bd5c49d",
+      "sha256": "890fce1048970738f009e46ea8ed668c5b3b3bd864b8c29ec2cfe96f0d87f93d",
       "license": "Apache-2.0"
     },
     {
@@ -103,7 +103,7 @@
       "category": "radio",
       "required": true,
       "defaultSelected": true,
-      "sha256": "fda2e025868f3cb30a19496092f1345314d57ba09059df4e91954f54ff275ef2",
+      "sha256": "d2a7b142f3434509ae854637d0ccf9536e29bc5eaa2994347a3d1d51076436be",
       "license": "Apache-2.0"
     },
     {

@@ -2,6 +2,14 @@
 Changelog for radiomaster_sdcard
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
+1.1.1 (2026-12-29)
+------------------
+* Changed the default names of motion slots 0 to 5 to match the robot:
+  GetUp, LieFaceDown, LieFaceUp, Squat, Dance1 and Dance2. The names of the
+  other slots start again at Mimic_custom1.
+* The firmware image is the same as in 1.1.0.
+* Contributors: Eunsung Kim
+
 1.1.0 (2026-12-23)
 ------------------
 * Changed the firmware to release the transmitter stop request at startup.
