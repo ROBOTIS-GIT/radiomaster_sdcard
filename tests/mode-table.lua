@@ -78,7 +78,16 @@ for _, root in ipairs(roots) do
       if content ~= nil then assert(closed and reads == 2) end
       checks = checks + 1
     end
-    local fallback = "Mimic_squat"
+    local fallback = "GetUp"
+    if root == "sdcard" then
+      -- The names follow mimic_selector 200 to 205 of the robot (ai_sapiens k1_config.yaml).
+      local names = {}
+      for name in tableText:gmatch("([^,\n]+),%d+,%-?%d+\n") do names[#names + 1] = name end
+      assert(table.concat(names, ",", 1, 6) == "GetUp,LieFaceDown,LieFaceUp,Squat,Dance1,Dance2",
+             "names of the first six slots")
+      local builtin = assert(source:match('local defaultModeTable = "(.-)"')):gsub("\\n", "\n")
+      assert(builtin == tableText:gsub("#[^\n]*\n", ""), path .. ": built-in table differs")
+    end
     check(nil, 200, fallback)
     check("", 200, fallback)
     check(tableText, 200, fallback)
